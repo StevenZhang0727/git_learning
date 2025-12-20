@@ -1,6 +1,6 @@
 #include <stdio.h>
 
 int main(void) {
-    printf("hello!"); // THis ia a new change
+    printf("hello!"); // This is a new change
     return 0;
 }
