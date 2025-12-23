@@ -1,6 +1,6 @@
 #include <stdio.h>
 
 int main(void) {
-    printf("hahahahahahahaha"); // This is dev branch
+    printf("Feature branch is the best!");
     return 0;
 }
